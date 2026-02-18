@@ -16,6 +16,14 @@
     <p>Temperature: <%= temperature %>°F</p>
     <p>Conditions: <%= description %></p>
 
+    <!-- Additional data -->
+    <p>Humidity: <%= humidity %>%</p>
+    <p>Pressure: <%= pressure %> hPa</p>
+    
+    <!-- Sunrise/sunset formatted by Moment.js in server.js -->
+    <p>Sunrise: <%= sunrise %></p>
+    <p>Sunset: <%= sunset %></p>
+
     <!-- Link back to home form -->
     <a href="/">Go home</a>
 </div>
