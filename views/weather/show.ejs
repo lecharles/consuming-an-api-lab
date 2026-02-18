@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Weather Results</title>
+</head>
+
+<body>
+
+    <h1>Your weather request returns...</h1>
+
+    <!-- EJS tags output the variables passed in from server.js -->
+    <p>City: <%= city %></p>
+    <p>Temperature: <%= temperature %>°F</p>
+    <p>Conditions: <%= description %></p>
+
+    <!-- Link back to home form -->
+    <a href="/">Go home</a>
+
+</body>
+
+</html>

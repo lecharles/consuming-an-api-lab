@@ -39,6 +39,15 @@ app.post('/weather', async (req, res) => {
     res.redirect(`/weather/show?city=${weatherData.name}&temperature=${weatherData.main.temp}&description=${weatherData.weather[0].description}`)
 })
 
+// reads weather data from query params and render show page
+app.get('/weather/show', (req, res) => {
+    const city = req.query.city
+    const temperature = req.query.temperature
+    const description = req.query.description
+
+    res.render('weather/show.ejs', { city, temperature, description })
+})
+
 // Listener
 app.listen(3000, () => {
     console.log("Server is running on port 3000");
