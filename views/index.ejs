@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Weather App</title>
+</head>
+
+<body>
+
+    <h1>Weather Lookup</h1>
+
+    <!-- Form sends zip code to POST /weather route -->
+    <form action="/weather" method="POST">
+
+        <!-- Label + input for zip code. name="zipCode" = req.body.zipCode in server.js -->
+        <label for="zipCode">Zip Code:</label>
+        <input type="text" id="zipCode" name="zipCode" placeholder="e.g. 94110" required />
+
+        <!-- Submits the form -->
+        <button type="submit">Get Weather</button>
+
+    </form>
+
+</body>
+
+</html>
