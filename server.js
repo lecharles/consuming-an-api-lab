@@ -12,6 +12,9 @@ app.use(express.urlencoded({ extended: true }));
 // Middleware to parse json data
 app.use(express.json());
 
+// serve static files (CSS, images) from the public folder
+app.use(express.static('public'))
+
 // Routes
 app.get("/", (req, res) => {    
     res.render("index.ejs");
